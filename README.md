@@ -4,7 +4,7 @@ While the AGU poster highlights 20–30 representative events, the linked PDF ab
 
 ## 📄 Resources
 
-* **[View Full Results]((https://github.com/Priyanshurgupta/Conditional-Diffusion-TS-for-Earthquakes/blob/main/Event%20Catalog.pdf)**
+**[View Full Results](./Event%20Catalog.pdf)**
 ---
 
 ## Contact
